@@ -1,0 +1,312 @@
+0000.000 (0) Opened log file at time: Fri, 26 Dec 2025 19:27:07 +0000 on https://deepskyblue-baboon-535842.hostingersite.com
+0000.001 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.9 WP: 6.9 PHP: 8.3.17 (litespeed, Linux in-mum-web1126.main-hosting.eu 4.18.0-553.53.1.lve.el8.x86_64 #1 SMP Wed May 28 17:01:02 UTC 2025 x86_64) MySQL: 11.8.3-MariaDB-log (max packet size=1073741824) WPLANG: en_US Server: LiteSpeed safe_mode: 0 max_execution_time: 900 memory_limit: 512M (used: 4.8M | 6M) multisite: N openssl: OpenSSL 1.1.1w  11 Sep 2023 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.001 (0) Free space on disk containing Updraft's temporary directory: 3764304.9 MB
+0000.003 (0) Tasks: Backup files: 1 (schedule: daily) Backup DB: 1 (schedule: daily)
+0000.004 (0) Requesting semaphore lock (fd) (apparently not via scheduler)
+0000.005 (0) Set semaphore last lock (fd) time to 2025-12-26 19:27:07
+0000.006 (0) Semaphore lock (fd) complete
+0000.008 (0) Backup run: resumption=0, nonce=c7da6068a205, file_nonce=c7da6068a205 begun at=1766777227 (0s ago), job type=backup
+0000.008 (0) Scheduling a resumption (1) after 300 seconds (1766777527) in case this run gets aborted
+0000.009 (0) Checking if we have a zip executable available
+0000.010 (0) Testing: /usr/bin/zip
+0000.013 (0) Output: zip warning: binziptest/test.zip not found or empty
+0000.014 (0) Output: adding: binziptest/subdir1/	(in=0) (out=0) (stored 0%)
+0000.014 (0) Output: adding: binziptest/subdir1/subdir2/	(in=0) (out=0) (stored 0%)
+0000.014 (0) Output: adding: binziptest/subdir1/subdir2/test.html	(in=131) (out=107) (deflated 18%)
+0000.015 (0) Output: total bytes=131, compressed=107 -> 18% savings
+0000.021 (0) Output: adding: binziptest/subdir1/subdir2/test2.html	(in=138) (out=113) (deflated 18%)
+0000.022 (0) Output: total bytes=269, compressed=220 -> 18% savings
+0000.023 (0) Working binary zip found: /usr/bin/zip
+0000.023 (0) Zip engine: found/will use a binary zip: /usr/bin/zip
+0000.024 (0) Creation of backups of directories: beginning
+0000.025 (0) Beginning creation of dump of plugins (split every: 25 MB)
+0000.150 (0) Total entities for the zip file: 760 directories, 4482 files (0 skipped as non-modified), 73.8 MB
+0000.153 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 100 files added (on-disk size: 0 KB)
+0000.155 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 200 files added (on-disk size: 0 KB)
+0000.157 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 300 files added (on-disk size: 0 KB)
+0000.159 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 400 files added (on-disk size: 0 KB)
+0000.161 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 500 files added (on-disk size: 0 KB)
+0000.163 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 600 files added (on-disk size: 0 KB)
+0000.165 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 700 files added (on-disk size: 0 KB)
+0000.167 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 800 files added (on-disk size: 0 KB)
+0000.169 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 25 MB added on this batch (25 MB, 4482 files batched, 871 (871) added so far); re-opening (prior size: 0 KB)
+0001.150 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: size is now: 7.60 MB
+0001.151 (0) A useful amount of data was added after this amount of zip processing: 1.3 s (normalised: 1.3 s, rate: 19290.6 KB/s)
+0001.152 (0) Performance is good - but we will not increase the amount of data we batch, as we are already at the present limit (time=1.3271260261536, normalised_time=1.3270734786121, max_time=1.1514959335327, data points known=1, max_bytes=26214400)
+0001.153 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 900 files added (on-disk size: 7795 KB)
+0001.156 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 1000 files added (on-disk size: 7795 KB)
+0001.159 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 1100 files added (on-disk size: 7795 KB)
+0001.162 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 1200 files added (on-disk size: 7795 KB)
+0001.165 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 1300 files added (on-disk size: 7795 KB)
+0001.168 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 1400 files added (on-disk size: 7795 KB)
+0001.170 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 1500 files added (on-disk size: 7795 KB)
+0001.172 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 1600 files added (on-disk size: 7795 KB)
+0001.175 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 1700 files added (on-disk size: 7795 KB)
+0001.177 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 1800 files added (on-disk size: 7795 KB)
+0001.179 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (10.4 MB, 4482 files batched, 1001 (1872) added so far); re-opening (prior size: 7795 KB)
+0001.737 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: size is now: 10.90 MB
+0001.739 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 1900 files added (on-disk size: 11184.9 KB)
+0001.742 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 2000 files added (on-disk size: 11184.9 KB)
+0001.744 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 2100 files added (on-disk size: 11184.9 KB)
+0001.747 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 2200 files added (on-disk size: 11184.9 KB)
+0001.749 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 2300 files added (on-disk size: 11184.9 KB)
+0001.751 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 2400 files added (on-disk size: 11184.9 KB)
+0001.754 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 2500 files added (on-disk size: 11184.9 KB)
+0001.756 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 2600 files added (on-disk size: 11184.9 KB)
+0001.758 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 2700 files added (on-disk size: 11184.9 KB)
+0001.761 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 2800 files added (on-disk size: 11184.9 KB)
+0001.763 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (4.7 MB, 4482 files batched, 1001 (2873) added so far); re-opening (prior size: 11184.9 KB)
+0002.126 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 2900 files added (on-disk size: 13381.8 KB)
+0002.129 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 3000 files added (on-disk size: 13381.8 KB)
+0002.131 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 3100 files added (on-disk size: 13381.8 KB)
+0002.134 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 3200 files added (on-disk size: 13381.8 KB)
+0002.136 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 3300 files added (on-disk size: 13381.8 KB)
+0002.138 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 3400 files added (on-disk size: 13381.8 KB)
+0002.141 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 3500 files added (on-disk size: 13381.8 KB)
+0002.143 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 3600 files added (on-disk size: 13381.8 KB)
+0002.145 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: 3700 files added (on-disk size: 13381.8 KB)
+0002.147 (0) Adding batch to zip file (UpdraftPlus_BinZip): possibly approaching split limit (23.6 MB, 910 (3783) files added so far); last ratio: 0.4607; re-opening (prior size: 13381.8 KB)
+0003.158 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.tmp: size is now: 19.90 MB
+0003.159 (0) Zip size is at/near split limit (19.9 MB / 25 MB) - bumping index (from: 0)
+0003.345 (0) Creating zip file manifest (backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.list-temp.tmp)
+0003.362 (0) Successfully created zip file manifest (size: 385831)
+0003.364 (0) Created plugins zip (0) - 20348.2 KB in 3.1 s (6493.3 KB/s) (checksums: sha1: 6c830b923a8cb2d5b1193e8116356b8debcc00b1, sha256: 801d8f42898cfd836d1456c0bcf80b2f7d90bec4d1d620680f1bf7f643cc7629)
+0003.367 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0003.368 (0) No remote despatch: user chose no remote backup service
+0003.368 (0) Recording as successfully uploaded: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip
+0003.369 (0) Deleting zip manifest (backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip.list.tmp)
+0003.369 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0003.370 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins2.zip.tmp: 3800 files added (on-disk size: 0 KB)
+0003.372 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins2.zip.tmp: 3900 files added (on-disk size: 0 KB)
+0003.375 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins2.zip.tmp: 4000 files added (on-disk size: 0 KB)
+0003.377 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins2.zip.tmp: 4100 files added (on-disk size: 0 KB)
+0003.379 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins2.zip.tmp: 4200 files added (on-disk size: 0 KB)
+0003.381 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins2.zip.tmp: 4300 files added (on-disk size: 0 KB)
+0003.384 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins2.zip.tmp: 4400 files added (on-disk size: 0 KB)
+0003.720 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins2.zip.tmp: size is now: 6.70 MB
+0003.724 (0) Creating zip file manifest (backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins2.zip.list-temp.tmp)
+0003.728 (0) Successfully created zip file manifest (size: 62613)
+0003.786 (0) Created plugins zip (1) - 6822.1 KB in 0.4 s (16160 KB/s) (sha1: aed19f224a59649dd671d4e797a7dbddfec3971b, sha256: fbe53a3eb18860d7d5e3f9cb44d8e62d90b665b46270ce60e92dffcc002cb897)
+0003.788 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0003.788 (0) No remote despatch: user chose no remote backup service
+0003.789 (0) Recording as successfully uploaded: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins2.zip
+0003.789 (0) Deleting zip manifest (backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins2.zip.list.tmp)
+0003.790 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0003.791 (0) Beginning creation of dump of themes (split every: 25 MB)
+0003.804 (0) Total entities for the zip file: 33 directories, 576 files (0 skipped as non-modified), 41.3 MB
+0003.806 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-themes.zip.tmp: 100 files added (on-disk size: 0 KB)
+0003.808 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-themes.zip.tmp: 200 files added (on-disk size: 0 KB)
+0003.810 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-themes.zip.tmp: 300 files added (on-disk size: 0 KB)
+0003.812 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-themes.zip.tmp: 400 files added (on-disk size: 0 KB)
+0003.814 (0) Zip: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-themes.zip.tmp: 500 files added (on-disk size: 0 KB)
+0003.815 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 25 MB added on this batch (25.2 MB, 576 files batched, 524 (524) added so far); re-opening (prior size: 0 KB)
+0004.619 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-themes.zip.tmp: size is now: 17.70 MB
+0004.620 (0) A useful amount of data was added after this amount of zip processing: 1.8 s (normalised: 1.8 s, rate: 14377.3 KB/s)
+0004.620 (0) Performance is good - but we will not increase the amount of data we batch, as we are already at the present limit (time=1.795725107193, normalised_time=1.7805789380555, max_time=4.6201109886169, data points known=1, max_bytes=26214400)
+0004.621 (0) Adding batch to zip file (UpdraftPlus_BinZip): possibly approaching split limit (9.6 MB, 14 (538) files added so far); last ratio: 0.7017; re-opening (prior size: 18115 KB)
+0005.213 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-themes.zip.tmp: size is now: 22.20 MB
+0005.214 (0) Zip size is at/near split limit (22.2 MB / 25 MB) - bumping index (from: 0)
+0005.448 (0) Creating zip file manifest (backup_2025-12-26-1927_Dave_Sport_c7da6068a205-themes.zip.list-temp.tmp)
+0005.451 (0) Successfully created zip file manifest (size: 34483)
+0005.452 (0) Created themes zip (0) - 22783.8 KB in 1.4 s (16012.5 KB/s) (checksums: sha1: 067b36ab12540b322b90a80ae609d9a3ca3278a4, sha256: 8bee727b6a5fef4808833a720cf2e1295d9d2801a17bdbe4b97ce43b7c2fcec4)
+0005.454 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0005.454 (0) No remote despatch: user chose no remote backup service
+0005.455 (0) Recording as successfully uploaded: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-themes.zip
+0005.455 (0) Deleting zip manifest (backup_2025-12-26-1927_Dave_Sport_c7da6068a205-themes.zip.list.tmp)
+0005.456 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0005.768 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-themes2.zip.tmp: size is now: 2.90 MB
+0005.769 (0) Creating zip file manifest (backup_2025-12-26-1927_Dave_Sport_c7da6068a205-themes2.zip.list-temp.tmp)
+0005.770 (0) Successfully created zip file manifest (size: 2168)
+0005.795 (0) Created themes zip (1) - 3015.6 KB in 0.3 s (8808.1 KB/s) (sha1: 3440139fcf1c63f48ddd27ec7c4839cce9359026, sha256: 2a047d9f0de128a42ec4805e11c0cd4ae657b606fa0400fddb7a41c79e13e1a4)
+0005.796 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0005.796 (0) No remote despatch: user chose no remote backup service
+0005.797 (0) Recording as successfully uploaded: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-themes2.zip
+0005.797 (0) Deleting zip manifest (backup_2025-12-26-1927_Dave_Sport_c7da6068a205-themes2.zip.list.tmp)
+0005.797 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0005.799 (0) Exclusion option setting (uploads): 
+0005.799 (0) Looking for candidates to backup in: /home/u518942720/domains/deepskyblue-baboon-535842.hostingersite.com/public_html/wp-content/uploads
+0005.800 (0) finding files: 2025: adding to list (1)
+0005.800 (0) Beginning creation of dump of uploads (split every: 25 MB)
+0005.802 (0) Total entities for the zip file: 2 directories, 7 files (0 skipped as non-modified), 0.1 MB
+0005.810 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-uploads.zip.tmp: size is now: 0.10 MB
+0005.812 (0) Creating zip file manifest (backup_2025-12-26-1927_Dave_Sport_c7da6068a205-uploads.zip.list-temp.tmp)
+0005.812 (0) Successfully created zip file manifest (size: 344)
+0005.814 (0) Created uploads zip (0) - 96.5 KB in 0 s (7327 KB/s) (sha1: 9ff432ff18370dbd75ef292bf00c0571f1b4e62a, sha256: c7b0f8d5da9b8104fff5e1e973e8801e165766099f20e1b79b09ff2c82ea7e4c)
+0005.816 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0005.816 (0) No remote despatch: user chose no remote backup service
+0005.816 (0) Recording as successfully uploaded: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-uploads.zip
+0005.817 (0) Deleting zip manifest (backup_2025-12-26-1927_Dave_Sport_c7da6068a205-uploads.zip.list.tmp)
+0005.818 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0005.819 (0) Beginning creation of dump of mu-plugins (split every: 25 MB)
+0005.820 (0) Total entities for the zip file: 1 directories, 2 files (0 skipped as non-modified), 0 MB
+0005.826 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-mu-plugins.zip.tmp: size is now: 0.00 MB
+0005.827 (0) Creating zip file manifest (backup_2025-12-26-1927_Dave_Sport_c7da6068a205-mu-plugins.zip.list-temp.tmp)
+0005.828 (0) Successfully created zip file manifest (size: 125)
+0005.829 (0) Created mu-plugins zip (0) - 5.1 KB in 0 s (568 KB/s) (sha1: b643b1e1fd2705074f7bda62d5a053f485114db0, sha256: 5d970eecd7cc6e10af971eadbaa13a071bfa426ba31ead3a3ee9a3399498e212)
+0005.831 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0005.831 (0) No remote despatch: user chose no remote backup service
+0005.831 (0) Recording as successfully uploaded: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-mu-plugins.zip
+0005.832 (0) Deleting zip manifest (backup_2025-12-26-1927_Dave_Sport_c7da6068a205-mu-plugins.zip.list.tmp)
+0005.832 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0005.833 (0) Beginning backup of other directories found in the content directory (index: 0)
+0005.834 (0) Exclusion option setting (others): 
+0005.834 (0) Looking for candidates to backup in: /home/u518942720/domains/deepskyblue-baboon-535842.hostingersite.com/public_html/wp-content
+0005.834 (0) finding files: plugins-old: adding to list (1)
+0005.835 (0) finding files: upgrade: adding to list (2)
+0005.835 (0) finding files: plugins: skipping: this is the plugins directory
+0005.835 (0) finding files: upgrade-temp-backup: adding to list (3)
+0005.835 (0) finding files: mu-plugins: skipping: this is the mu-plugins directory
+0005.836 (0) finding files: litespeed: adding to list (4)
+0005.836 (0) finding files: index.php-old: adding to list (5)
+0005.836 (0) finding files: index.php: adding to list (6)
+0005.836 (0) finding files: uploads: skipping: this is the uploads directory
+0005.836 (0) finding files: themes-old: adding to list (7)
+0005.837 (0) finding files: themes: skipping: this is the themes directory
+0005.837 (0) finding files: uploads-old: adding to list (8)
+0005.837 (0) finding files: updraft: skipping: this is the updraft directory
+0005.837 (0) finding files: cache: adding to list (9)
+0005.839 (0) Total entities for the zip file: 8 directories, 5 files (0 skipped as non-modified), 0 MB
+0005.846 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-others.zip.tmp: size is now: 0.00 MB
+0005.848 (0) Creating zip file manifest (backup_2025-12-26-1927_Dave_Sport_c7da6068a205-others.zip.list-temp.tmp)
+0005.848 (0) Successfully created zip file manifest (size: 162)
+0005.850 (0) Created others zip (0) - 2.1 KB in 0 s (191.9 KB/s) (sha1: 70bf99e8837775d722c76bc5248d49cdd4903cf1, sha256: e9f4531cdc03593e8b0393e423746aba0999b2820dae6a566be0dea61b91f671)
+0005.851 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0005.851 (0) No remote despatch: user chose no remote backup service
+0005.852 (0) Recording as successfully uploaded: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-others.zip
+0005.852 (0) Deleting zip manifest (backup_2025-12-26-1927_Dave_Sport_c7da6068a205-others.zip.list.tmp)
+0005.853 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0005.855 (0) Saving backup status to database (elements: 12)
+0005.856 (0) Beginning creation of database dump (WordPress DB)
+0005.856 (0) SQL compatibility mode is: NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION
+0005.857 (0) Testing potential mysqldump binary: /usr/bin/mysqldump
+0005.882 (0) Output: /*M!999999\- enable the sandbox mode */ \n/*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;\n/*!40103 SET TIME_ZONE='+00:00' */;\n/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;\n/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;\n/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;\n/*M!100616 SET @OLD_NOTE_VERBOSITY=@@NOTE_VERBOSITY, NOTE_VERBOSITY=0 */;\nDROP TABLE IF EXISTS `wp_options`;\n/*!40101 SET @saved_cs_client     = @@character_set_c (truncated - 1573 bytes total)
+0005.883 (0) Working binary mysqldump found: /usr/bin/mysqldump
+0005.887 (0) Table wp_options: Total expected rows (via COUNT): 297
+0005.888 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0005.894 (0) Table wp_options: Rows added in this batch (next record: 1868): 283 (uncompressed bytes in this segment=144350) in 0.01 seconds
+0005.896 (0) Table wp_options: finishing file(s) (2, 29.2 KB)
+0005.899 (0) Table wp_users: Total expected rows (via COUNT): 1
+0005.899 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0005.900 (0) Table wp_users: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=1265) in 0.00 seconds
+0005.902 (0) Table wp_users: finishing file(s) (2, 0.6 KB)
+0005.905 (0) Table wp_usermeta: Total expected rows (via COUNT): 46
+0005.905 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0005.906 (0) Table wp_usermeta: Rows added in this batch (next record: 314): 46 (uncompressed bytes in this segment=6641) in 0.00 seconds
+0005.909 (0) Table wp_usermeta: finishing file(s) (2, 2.4 KB)
+0005.911 (0) Table wp_commentmeta: Total expected rows (via COUNT): 4
+0005.912 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0005.913 (0) Table wp_commentmeta: Rows added in this batch (next record: 4): 4 (uncompressed bytes in this segment=857) in 0.00 seconds
+0005.915 (0) Table wp_commentmeta: finishing file(s) (2, 0.5 KB)
+0005.917 (0) Table wp_comments: Total expected rows (via COUNT): 3
+0005.917 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0005.918 (0) Table wp_comments: Rows added in this batch (next record: 3): 3 (uncompressed bytes in this segment=2342) in 0.00 seconds
+0005.920 (0) Table wp_comments: finishing file(s) (2, 0.9 KB)
+0005.922 (0) Table wp_links: Total expected rows (via COUNT): 0
+0005.923 (0) Table wp_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1027) in 0.00 seconds
+0005.925 (0) Table wp_links: finishing file(s) (2, 0.5 KB)
+0005.928 (0) Table wp_postmeta: Total expected rows (approximate): 4442
+0005.949 (0) Table wp_postmeta: Rows added in this batch (next record: 5338): 4393 (uncompressed bytes in this segment=344810) in 0.02 seconds
+0005.951 (0) Table wp_postmeta: finishing file(s) (2, 54.1 KB)
+0005.955 (0) Table wp_posts: Total expected rows (via COUNT): 482
+0005.955 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0006.004 (0) Table wp_posts: Rows added in this batch (next record: 2147): 482 (uncompressed bytes in this segment=1497241) in 0.05 seconds
+0006.006 (0) Table wp_posts: finishing file(s) (2, 298.7 KB)
+0006.009 (0) Table wp_term_relationships: Total expected rows (approximate): 874
+0006.011 (0) Table wp_term_relationships: Rows added in this batch (next record: 100000): 874 (uncompressed bytes in this segment=14129) in 0.00 seconds
+0006.013 (0) Table wp_term_relationships: finishing file(s) (2, 2.6 KB)
+0006.016 (0) Table wp_term_taxonomy: Total expected rows (via COUNT): 189
+0006.016 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0006.018 (0) Table wp_term_taxonomy: Rows added in this batch (next record: 205): 189 (uncompressed bytes in this segment=7356) in 0.00 seconds
+0006.020 (0) Table wp_term_taxonomy: finishing file(s) (2, 1.6 KB)
+0006.023 (0) Table wp_termmeta: Total expected rows (via COUNT): 0
+0006.024 (0) Table wp_termmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=607) in 0.00 seconds
+0006.026 (0) Table wp_termmeta: finishing file(s) (2, 0.4 KB)
+0006.028 (0) Table wp_terms: Total expected rows (via COUNT): 189
+0006.029 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0006.030 (0) Table wp_terms: Rows added in this batch (next record: 205): 189 (uncompressed bytes in this segment=9281) in 0.00 seconds
+0006.032 (0) Table wp_terms: finishing file(s) (2, 3.3 KB)
+0006.034 (0) Table wp_actionscheduler_actions: Total expected rows (via COUNT): 5
+0006.035 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0006.036 (0) Table wp_actionscheduler_actions: Rows added in this batch (next record: 10): 5 (uncompressed bytes in this segment=4024) in 0.00 seconds
+0006.038 (0) Table wp_actionscheduler_actions: finishing file(s) (2, 1 KB)
+0006.039 (0) Table wp_actionscheduler_claims: Total expected rows (via COUNT): 0
+0006.040 (0) Table wp_actionscheduler_claims: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=623) in 0.00 seconds
+0006.042 (0) Table wp_actionscheduler_claims: finishing file(s) (2, 0.4 KB)
+0006.044 (0) Table wp_actionscheduler_groups: Total expected rows (via COUNT): 3
+0006.044 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0006.045 (0) Table wp_actionscheduler_groups: Rows added in this batch (next record: 3): 3 (uncompressed bytes in this segment=708) in 0.00 seconds
+0006.046 (0) Table wp_actionscheduler_groups: finishing file(s) (2, 0.4 KB)
+0006.048 (0) Table wp_actionscheduler_logs: Total expected rows (via COUNT): 11
+0006.049 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0006.049 (0) Table wp_actionscheduler_logs: Rows added in this batch (next record: 11): 11 (uncompressed bytes in this segment=1722) in 0.00 seconds
+0006.051 (0) Table wp_actionscheduler_logs: finishing file(s) (2, 0.6 KB)
+0006.053 (0) Table wp_hostinger_reach_carts: Total expected rows (approximate): 0
+0006.054 (0) Table wp_hostinger_reach_carts: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=831) in 0.00 seconds
+0006.056 (0) Table wp_hostinger_reach_carts: finishing file(s) (2, 0.4 KB)
+0006.058 (0) Table wp_hostinger_reach_contact_lists: Total expected rows (via COUNT): 0
+0006.058 (0) Table wp_hostinger_reach_contact_lists: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=583) in 0.00 seconds
+0006.060 (0) Table wp_hostinger_reach_contact_lists: finishing file(s) (2, 0.3 KB)
+0006.062 (0) Table wp_hostinger_reach_forms: Total expected rows (via COUNT): 0
+0006.063 (0) Table wp_hostinger_reach_forms: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=828) in 0.00 seconds
+0006.064 (0) Table wp_hostinger_reach_forms: finishing file(s) (2, 0.4 KB)
+0006.065 (0) PHP event: code E_WARNING: filemtime(): stat failed for /home/u518942720/domains/deepskyblue-baboon-535842.hostingersite.com/public_html/wp-content/updraft/backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db.gz (line 1923, wp-content/plugins/updraftplus/backup.php)
+0006.065 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_options.table.tmpr1869.gz (1/19/fopen): adding to final database dump
+0006.066 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_options.table.gz (2/19/fopen): adding to final database dump
+0006.066 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_users.table.tmpr2.gz (3/19/fopen): adding to final database dump
+0006.067 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_users.table.gz (4/19/fopen): adding to final database dump
+0006.067 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_usermeta.table.tmpr315.gz (5/19/fopen): adding to final database dump
+0006.067 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_usermeta.table.gz (6/19/fopen): adding to final database dump
+0006.068 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_commentmeta.table.tmpr5.gz (7/19/fopen): adding to final database dump
+0006.068 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_commentmeta.table.gz (8/19/fopen): adding to final database dump
+0006.068 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_comments.table.tmpr4.gz (9/19/fopen): adding to final database dump
+0006.069 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_comments.table.gz (10/19/fopen): adding to final database dump
+0006.069 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_links.table.tmpr0.gz (11/19/fopen): adding to final database dump
+0006.069 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_links.table.gz (12/19/fopen): adding to final database dump
+0006.069 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_postmeta.table.tmpr5339.gz (13/19/fopen): adding to final database dump
+0006.071 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_postmeta.table.gz (14/19/fopen): adding to final database dump
+0006.071 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_posts.table.tmpr2148.gz (15/19/fopen): adding to final database dump
+0006.076 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_posts.table.gz (16/19/fopen): adding to final database dump
+0006.077 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_term_relationships.table.tmpr100001.gz (17/19/fopen): adding to final database dump
+0006.077 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_term_relationships.table.gz (18/19/fopen): adding to final database dump
+0006.077 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_term_taxonomy.table.tmpr206.gz (19/19/fopen): adding to final database dump
+0006.078 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_term_taxonomy.table.gz (20/19/fopen): adding to final database dump
+0006.078 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_termmeta.table.tmpr0.gz (21/19/fopen): adding to final database dump
+0006.078 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_termmeta.table.gz (22/19/fopen): adding to final database dump
+0006.078 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_terms.table.tmpr206.gz (23/19/fopen): adding to final database dump
+0006.079 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_terms.table.gz (24/19/fopen): adding to final database dump
+0006.079 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_actionscheduler_actions.table.tmpr11.gz (25/19/fopen): adding to final database dump
+0006.079 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_actionscheduler_actions.table.gz (26/19/fopen): adding to final database dump
+0006.080 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_actionscheduler_claims.table.tmpr0.gz (27/19/fopen): adding to final database dump
+0006.080 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_actionscheduler_claims.table.gz (28/19/fopen): adding to final database dump
+0006.080 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_actionscheduler_groups.table.tmpr4.gz (29/19/fopen): adding to final database dump
+0006.081 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_actionscheduler_groups.table.gz (30/19/fopen): adding to final database dump
+0006.081 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_actionscheduler_logs.table.tmpr12.gz (31/19/fopen): adding to final database dump
+0006.081 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_actionscheduler_logs.table.gz (32/19/fopen): adding to final database dump
+0006.081 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_hostinger_reach_carts.table.tmpr1.gz (33/19/fopen): adding to final database dump
+0006.082 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_hostinger_reach_carts.table.gz (34/19/fopen): adding to final database dump
+0006.082 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_hostinger_reach_contact_lists.table.tmpr0.gz (35/19/fopen): adding to final database dump
+0006.082 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_hostinger_reach_contact_lists.table.gz (36/19/fopen): adding to final database dump
+0006.082 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_hostinger_reach_forms.table.tmpr0.gz (37/19/fopen): adding to final database dump
+0006.083 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db-table-wp_hostinger_reach_forms.table.gz (38/19/fopen): adding to final database dump
+0006.086 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db.gz: finished writing out complete database file (398.5 KB)
+0006.093 (0) Total database tables backed up: 19 (backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db.gz, size: 408207, sha1: 51963e52c4ad75ec4f3c8a5d1dd9fa5584b3683f, sha256: 25d45180252f171291117bc2a56012ab056f5a002ff725198e9b315b2e5e962a)
+0006.096 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins.zip: plugins: This file has already been successfully processed
+0006.096 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-plugins2.zip: plugins: This file has already been successfully processed
+0006.096 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-themes.zip: themes: This file has already been successfully processed
+0006.096 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-themes2.zip: themes: This file has already been successfully processed
+0006.097 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-uploads.zip: uploads: This file has already been successfully processed
+0006.097 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-mu-plugins.zip: mu-plugins: This file has already been successfully processed
+0006.097 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-others.zip: others: This file has already been successfully processed
+0006.097 (0) backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db.gz: db: This file has not yet been successfully uploaded: will queue
+0006.098 (0) Saving backup history. Total backup size: 52.2 MB
+0006.099 (0) Requesting upload of the files that have not yet been successfully uploaded (1)
+0006.100 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0006.100 (0) No remote despatch: user chose no remote backup service
+0006.101 (0) Recording as successfully uploaded: backup_2025-12-26-1927_Dave_Sport_c7da6068a205-db.gz
+0006.101 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0006.102 (0) Resume backup (c7da6068a205, 0): finish run
+0006.103 (0) Decremented the semaphore (fd) by 1
+0006.103 (0) Semaphore (fd) unlocked
+0006.103 (0) There were no errors in the uploads, so the 'resume' event (1) is being unscheduled
+0006.105 (0) No email will/can be sent - the user has not configured an email address.
+0006.105 (0) The backup succeeded and is now complete

@@ -1,0 +1,161 @@
+0000.001 () Opened log file at time: Wed, 24 Dec 2025 19:10:08 +0000 on https://deepskyblue-baboon-535842.hostingersite.com
+0000.001 () UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.9 WP: 6.9 PHP: 8.3.17 (litespeed, Linux in-mum-web1126.main-hosting.eu 4.18.0-553.53.1.lve.el8.x86_64 #1 SMP Wed May 28 17:01:02 UTC 2025 x86_64) MySQL: 11.8.3-MariaDB-log (max packet size=1073741824) WPLANG: en_US Server: LiteSpeed safe_mode: 0 max_execution_time: 900 memory_limit: 512M (used: 4M | 6M) multisite: N openssl: OpenSSL 1.1.1w  11 Sep 2023 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.001 () Free space on disk containing Updraft's temporary directory: 3805723.3 MB
+0000.003 () Restore setup, now closing connection and starting restore over AJAX.
+0000.002 () Opened log file at time: Wed, 24 Dec 2025 19:10:09 +0000 on https://deepskyblue-baboon-535842.hostingersite.com
+0000.002 () UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.9 WP: 6.9 PHP: 8.3.17 (litespeed, Linux in-mum-web1126.main-hosting.eu 4.18.0-553.53.1.lve.el8.x86_64 #1 SMP Wed May 28 17:01:02 UTC 2025 x86_64) MySQL: 11.8.3-MariaDB-log (max packet size=1073741824) WPLANG: en_US Server: LiteSpeed safe_mode: 0 max_execution_time: 900 memory_limit: 512M (used: 2.9M | 4M) multisite: N openssl: OpenSSL 1.1.1w  11 Sep 2023 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.002 () Free space on disk containing Updraft's temporary directory: 3805722.4 MB
+0000.003 () Ensuring WP_Filesystem is setup for a restore
+0000.003 () WP_Filesystem is setup and ready for a restore
+0000.004 () Restore job started. Entities to restore: plugins, themes, uploads, others, db. Restore options: {"updraft_restorer_replacesiteurl":"1","include_unspecified_tables":false,"tables_to_restore":["ds_options","ds_users","ds_usermeta","ds_commentmeta","ds_comments","ds_links","ds_postmeta","ds_posts","ds_term_relationships","ds_term_taxonomy","ds_termmeta","ds_terms"],"tables_to_skip":[],"updraft_encryptionphrase":"","updraft_restorer_wpcore_includewpconfig":false,"updraft_incremental_restore_point":-1}
+0000.005 () PHP event: code E_WARNING: mkdir(): File exists (line 558, wp-admin/includes/class-wp-filesystem-direct.php)
+0000.006 () Entity: db
+0000.006 () restore_backup(backup_file=backup_2025-12-24-1906_Dave_Sport_fad185b95736-db.gz, type=db, info=a:0:{}, last_one=)
+0000.006 () Unpacking backup... (backup_2025-12-24-1906_Dave_Sport_fad185b95736-db.gz, 0.6 Mb)
+0000.006 () PHP event: code E_WARNING: mkdir(): File exists (line 558, wp-admin/includes/class-wp-filesystem-direct.php)
+0000.008 () Database successfully unpacked
+0000.008 () Restoring the database (on a large site this can take a long time - if it times out (which can happen if your web hosting company has configured your hosting to limit resources) then you should use a different method, such as phpMyAdmin)...
+0000.008 () Using direct MySQL access; value of use_mysqli is: 1
+0000.008 () SQL compatibility mode is: NO_AUTO_VALUE_ON_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION
+0000.059 () Max packet size: 1024 MB
+0000.059 () Entering maintenance mode
+0000.059 () Enabling Maintenance mode&#8230;
+0000.067 () Backup of: http://localhost/davesport
+0000.068 () Content URL: http://localhost/davesport/wp-content
+0000.068 () Uploads URL: http://localhost/davesport/wp-content/uploads
+0000.068 () Old table prefix: ds_
+0000.068 () Old ABSPATH: C:\xampp\htdocs\davesport/
+0000.068 () UpdraftPlus plugin slug: updraftplus/updraftplus.php
+0000.068 () Site information: multisite=0
+0000.068 () Site information: sql_mode=NO_ZERO_IN_DATE,NO_ENGINE_SUBSTITUTION
+0000.069 () Skipped execution of SQL statement (unwanted or internally handled type=18): /*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+0000.069 () New table prefix: vs_
+0000.081 () Processing table (InnoDB): ds_options - will restore as: vs_options
+0000.181 () Atomic restore: dropping original table (wp_options)
+0000.201 () Atomic restore: renaming new table (vs_options) to final table name (wp_options)
+0000.203 () Restoring prior UD configuration (table: wp_options; keys: 102)
+0000.271 () Table prefix has changed: changing options table field(s) accordingly (options)
+0000.271 () Options table fields changed OK
+0000.274 () Search and replacing table: wp_options: rows: 282
+0000.291 () Processing table (InnoDB): ds_users - will restore as: vs_users
+0000.333 () Atomic restore: dropping original table (wp_users)
+0000.351 () Atomic restore: renaming new table (vs_users) to final table name (wp_users)
+0000.354 () Search and replacing table: wp_users: rows: 1
+0000.355 () Processing table (InnoDB): ds_usermeta - will restore as: vs_usermeta
+0000.374 () Atomic restore: dropping original table (wp_usermeta)
+0000.392 () Atomic restore: renaming new table (vs_usermeta) to final table name (wp_usermeta)
+0000.394 () Table prefix has changed: changing usermeta table field(s) accordingly
+0000.395 () Usermeta table fields changed OK
+0000.397 () Search and replacing table: wp_usermeta: rows: 25
+0000.398 () Processing table (InnoDB): ds_commentmeta - will restore as: vs_commentmeta
+0000.440 () Atomic restore: dropping original table (wp_commentmeta)
+0000.450 () Atomic restore: renaming new table (vs_commentmeta) to final table name (wp_commentmeta)
+0000.454 () Search and replacing table: wp_commentmeta: rows: 4
+0000.455 () Processing table (InnoDB): ds_comments - will restore as: vs_comments
+0000.475 () Atomic restore: dropping original table (wp_comments)
+0000.493 () Atomic restore: renaming new table (vs_comments) to final table name (wp_comments)
+0000.512 () Search and replacing table: wp_comments: rows: 3
+0000.513 () Processing table (InnoDB): ds_links - will restore as: vs_links
+0000.539 () Atomic restore: dropping original table (wp_links)
+0000.556 () Atomic restore: renaming new table (vs_links) to final table name (wp_links)
+0000.560 () Search and replacing table: wp_links: rows: 0
+0000.560 () Processing table (InnoDB): ds_postmeta - will restore as: vs_postmeta
+0000.702 () Atomic restore: dropping original table (wp_postmeta)
+0000.716 () Atomic restore: renaming new table (vs_postmeta) to final table name (wp_postmeta)
+0000.721 () Search and replacing table: wp_postmeta: rows: 159
+0000.726 () Processing table (InnoDB): ds_posts - will restore as: vs_posts
+0000.843 () Atomic restore: dropping original table (wp_posts)
+0000.855 () Atomic restore: renaming new table (vs_posts) to final table name (wp_posts)
+0000.859 () Skipping search/replace on GUID column in posts table
+0000.859 () Search and replacing table: wp_posts: rows: 285
+0000.951 () Processing table (InnoDB): ds_term_relationships - will restore as: vs_term_relationships
+0000.989 () Atomic restore: dropping original table (wp_term_relationships)
+0001.005 () Atomic restore: renaming new table (vs_term_relationships) to final table name (wp_term_relationships)
+0001.007 () Skipping this table: data in this table (wp_term_relationships) should not be search/replaced
+0001.007 () Processing table (InnoDB): ds_term_taxonomy - will restore as: vs_term_taxonomy
+0001.027 () Atomic restore: dropping original table (wp_term_taxonomy)
+0001.038 () Atomic restore: renaming new table (vs_term_taxonomy) to final table name (wp_term_taxonomy)
+0001.041 () Search and replacing table: wp_term_taxonomy: rows: 150
+0001.043 () Processing table (InnoDB): ds_termmeta - will restore as: vs_termmeta
+0001.059 () Atomic restore: dropping original table (wp_termmeta)
+0001.073 () Atomic restore: renaming new table (vs_termmeta) to final table name (wp_termmeta)
+0001.079 () Search and replacing table: wp_termmeta: rows: 0
+0001.080 () Processing table (InnoDB): ds_terms - will restore as: vs_terms
+0001.087 () Skipped execution of SQL statement (unwanted or internally handled type=18): /*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+0001.087 () Unlocking database and leaving maintenance mode
+0001.087 () Disabling Maintenance mode&#8230;
+0001.087 () Atomic restore: dropping original table (wp_terms)
+0001.099 () Atomic restore: renaming new table (vs_terms) to final table name (wp_terms)
+0001.102 () Search and replacing table: wp_terms: rows: 150
+0001.104 () Finished: lines processed: 47 in 1.09 seconds
+0001.105 () Cleaning up rubbish...
+0001.105 () Begin search and replace (updraftplus_restored_db)
+0001.105 () [Database-replace-site-url] Database: search and replace site URL
+0001.106 () Database search and replace: replace http://localhost/davesport in backup dump with https://deepskyblue-baboon-535842.hostingersite.com
+0001.106 () Database search and replace: replace http://www.localhost/davesport in backup dump with https://deepskyblue-baboon-535842.hostingersite.com
+0001.106 () Database search and replace: replace https://www.localhost/davesport in backup dump with https://deepskyblue-baboon-535842.hostingersite.com
+0001.106 () Database search and replace: replace https://localhost/davesport in backup dump with https://deepskyblue-baboon-535842.hostingersite.com
+0001.106 () Database search and replace: replace C:\xampp\htdocs\davesport in backup dump with /home/u518942720/domains/deepskyblue-baboon-535842.hostingersite.com/public_html
+0001.107 () Search and replacing table: wp_commentmeta: already done
+0001.107 () Search and replacing table: wp_comments: already done
+0001.107 () Search and replacing table: wp_links: already done
+0001.107 () Search and replacing table: wp_options: already done
+0001.107 () Search and replacing table: wp_postmeta: already done
+0001.107 () Search and replacing table: wp_posts: already done
+0001.107 () Search and replacing table: wp_term_relationships: already done
+0001.107 () Search and replacing table: wp_term_taxonomy: already done
+0001.107 () Search and replacing table: wp_termmeta: already done
+0001.107 () Search and replacing table: wp_terms: already done
+0001.108 () Search and replacing table: wp_usermeta: already done
+0001.108 () Search and replacing table: wp_users: already done
+0001.109 () Search and replacing table: wp_actionscheduler_actions: rows: 5
+0001.111 () Search and replacing table: wp_actionscheduler_claims: rows: 0
+0001.112 () Search and replacing table: wp_actionscheduler_groups: rows: 3
+0001.114 () Search and replacing table: wp_actionscheduler_logs: rows: 11
+0001.116 () Search and replacing table: wp_hostinger_reach_carts: rows: 0
+0001.118 () Search and replacing table: wp_hostinger_reach_contact_lists: rows: 0
+0001.119 () Search and replacing table: wp_hostinger_reach_forms: rows: 0
+0001.123 () Entity: plugins
+0001.123 () restore_backup(backup_file=backup_2025-12-24-1906_Dave_Sport_fad185b95736-plugins.zip, type=plugins, info=a:3:{s:4:"path";s:99:"/home/u518942720/domains/deepskyblue-baboon-535842.hostingersite.com/public_html/wp-content/plugins";s:11:"description";s:7:"Plugins";s:20:"singular_description";s:6:"Plugin";}, last_one=)
+0001.124 () Unpacking backup... (backup_2025-12-24-1906_Dave_Sport_fad185b95736-plugins.zip, 12.8 MB)
+0001.126 () Unzipping backup_2025-12-24-1906_Dave_Sport_fad185b95736-plugins.zip to /home/u518942720/domains/deepskyblue-baboon-535842.hostingersite.com/public_html/wp-content/upgrade/3fd9fd1d/ using UpdraftPlus_ZipArchive, starting index 0
+0001.446 () Unzip progress: 1002 out of 2072 files (25.7 MB, plugins/updraftplus/templates/wp-admin/notices/bottom-notice.php)
+0001.659 () Unzip progress: 2003 out of 2072 files (32.1 MB, plugins/wordpress-importer/php-toolkit/DataLiberation/vendor-patched/rowbot/url/tests/WhatWg/URLConstructorTest.php)
+0001.673 () Unzip progress: 2072 out of 2072 files (32.6 MB, plugins/wordpress-importer/php-toolkit/XML/LICENSE.md)
+0001.674 () Moving old data: filesystem method / updraft_dir is potentially possible
+0001.674 () Moving old data: can potentially use wp_filesystem method / -old
+0001.674 () Moving old data out of the way...
+0002.053 () Top-level entities being moved: updraftplus, wordpress-importer, index.php, akismet, hello.php, copy-delete-posts
+0002.054 () Moving unpacked backup into place...
+0002.237 () Top-level entities being moved: updraftplus, wordpress-importer, index.php, akismet, hello.php, copy-delete-posts
+0002.238 () Cleaning up rubbish...
+0002.239 () Entity: themes
+0002.239 () restore_backup(backup_file=backup_2025-12-24-1906_Dave_Sport_fad185b95736-themes.zip, type=themes, info=a:3:{s:4:"path";s:98:"/home/u518942720/domains/deepskyblue-baboon-535842.hostingersite.com/public_html/wp-content/themes";s:11:"description";s:6:"Themes";s:20:"singular_description";s:5:"Theme";}, last_one=)
+0002.240 () Unpacking backup... (backup_2025-12-24-1906_Dave_Sport_fad185b95736-themes.zip, 24.4 MB)
+0002.240 () Unzipping backup_2025-12-24-1906_Dave_Sport_fad185b95736-themes.zip to /home/u518942720/domains/deepskyblue-baboon-535842.hostingersite.com/public_html/wp-content/upgrade/2d598a55/ using UpdraftPlus_ZipArchive, starting index 0
+0002.578 () Unzip progress: 607 out of 607 files (41.3 MB, themes/index.php)
+0002.579 () Moving old data: filesystem method / updraft_dir is potentially possible
+0002.579 () Moving old data: can potentially use wp_filesystem method / -old
+0002.579 () Moving old data out of the way...
+0002.691 () Top-level entities being moved: davesport, index.php
+0002.691 () Moving unpacked backup into place...
+0002.743 () Top-level entities being moved: davesport, index.php
+0002.744 () Cleaning up rubbish...
+0002.745 () Entity: uploads
+0002.745 () restore_backup(backup_file=backup_2025-12-24-1906_Dave_Sport_fad185b95736-uploads.zip, type=uploads, info=a:2:{s:4:"path";s:99:"/home/u518942720/domains/deepskyblue-baboon-535842.hostingersite.com/public_html/wp-content/uploads";s:11:"description";s:7:"Uploads";}, last_one=)
+0002.746 () Unpacking backup... (backup_2025-12-24-1906_Dave_Sport_fad185b95736-uploads.zip, 0.1 MB)
+0002.746 () Unzipping backup_2025-12-24-1906_Dave_Sport_fad185b95736-uploads.zip to /home/u518942720/domains/deepskyblue-baboon-535842.hostingersite.com/public_html/wp-content/upgrade/4cd9dbd6/ using UpdraftPlus_ZipArchive, starting index 0
+0002.748 () Unzip progress: 4 out of 4 files (58.7 KB, uploads/2025/12/logo.png)
+0002.748 () Moving old data: filesystem method / updraft_dir is potentially possible
+0002.749 () Moving old data: can potentially use wp_filesystem method / -old
+0002.749 () Moving old data out of the way...
+0002.749 () Moving unpacked backup into place...
+0002.750 () Cleaning up rubbish...
+0002.751 () Entity: others
+0002.751 () restore_backup(backup_file=backup_2025-12-24-1906_Dave_Sport_fad185b95736-others.zip, type=others, info=a:2:{s:4:"path";s:91:"/home/u518942720/domains/deepskyblue-baboon-535842.hostingersite.com/public_html/wp-content";s:11:"description";s:6:"Others";}, last_one=1)
+0002.751 () Unpacking backup... (backup_2025-12-24-1906_Dave_Sport_fad185b95736-others.zip, 0 MB)
+0002.752 () Unzipping backup_2025-12-24-1906_Dave_Sport_fad185b95736-others.zip to /home/u518942720/domains/deepskyblue-baboon-535842.hostingersite.com/public_html/wp-content/upgrade/7cbcb288/ using UpdraftPlus_ZipArchive, starting index 0
+0002.753 () Unzip progress: 1 out of 1 files (28 B, index.php)
+0002.753 () Cleaning up rubbish...
+0002.764 () Restore successful!
+0002.764 () Restore successful

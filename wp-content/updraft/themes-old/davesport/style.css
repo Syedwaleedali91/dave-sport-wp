@@ -1,0 +1,14 @@
+.blog-style3 .blog-img img {
+  min-height: 295px;
+  width: 100%;
+  object-fit: cover;
+  /* Large devices */
+}
+.img-custom {
+  height: 100vh !important;
+}
+.custom-img-1 {
+    width: 100% !important;
+    height: 107px !important;
+    object-fit: cover;
+}

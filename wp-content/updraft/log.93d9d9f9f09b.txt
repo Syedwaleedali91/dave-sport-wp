@@ -1,0 +1,15 @@
+0000.001 () Opened log file at time: Wed, 24 Dec 2025 19:09:46 +0000 on https://deepskyblue-baboon-535842.hostingersite.com
+0000.001 () UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.9 WP: 6.9 PHP: 8.3.17 (litespeed, Linux in-mum-web1126.main-hosting.eu 4.18.0-553.53.1.lve.el8.x86_64 #1 SMP Wed May 28 17:01:02 UTC 2025 x86_64) MySQL: 11.8.3-MariaDB-log (max packet size=1073741824) WPLANG: en_US Server: LiteSpeed safe_mode: 0 max_execution_time: 900 memory_limit: 512M (used: 4M | 6M) multisite: N openssl: OpenSSL 1.1.1w  11 Sep 2023 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.001 () Free space on disk containing Updraft's temporary directory: 3805785.6 MB
+0000.034 () Restore setup, now closing connection and starting restore over AJAX.
+0000.002 () Opened log file at time: Wed, 24 Dec 2025 19:09:47 +0000 on https://deepskyblue-baboon-535842.hostingersite.com
+0000.002 () UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.9 WP: 6.9 PHP: 8.3.17 (litespeed, Linux in-mum-web1126.main-hosting.eu 4.18.0-553.53.1.lve.el8.x86_64 #1 SMP Wed May 28 17:01:02 UTC 2025 x86_64) MySQL: 11.8.3-MariaDB-log (max packet size=1073741824) WPLANG: en_US Server: LiteSpeed safe_mode: 0 max_execution_time: 900 memory_limit: 512M (used: 2.9M | 4M) multisite: N openssl: OpenSSL 1.1.1w  11 Sep 2023 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.002 () Free space on disk containing Updraft's temporary directory: 3805766.6 MB
+0000.002 () Ensuring WP_Filesystem is setup for a restore
+0000.002 () WP_Filesystem is setup and ready for a restore
+0000.004 () Restore job started. Entities to restore: plugins, themes, uploads, others, db. Restore options: {"updraft_restorer_replacesiteurl":"1","include_unspecified_tables":false,"tables_to_restore":["ds_options","ds_users","ds_usermeta","ds_commentmeta","ds_comments","ds_links","ds_postmeta","ds_posts","ds_term_relationships","ds_term_taxonomy","ds_termmeta","ds_terms"],"tables_to_skip":[],"updraft_encryptionphrase":"","updraft_restorer_wpcore_includewpconfig":false,"updraft_incremental_restore_point":-1}
+0000.004 () PHP event: code E_WARNING: mkdir(): File exists (line 558, wp-admin/includes/class-wp-filesystem-direct.php)
+0000.005 () Error message: Existing unremoved folders from a previous restore exist (please use the "Delete old folders" button to delete them before trying again): /home/u518942720/domains/deepskyblue-baboon-535842.hostingersite.com/public_html/wp-content/updraft/plugins-old
+0000.006 () Restore failed...
+0000.006 () Error message: Existing unremoved folders from a previous restore exist (please use the "Delete old folders" button to delete them before trying again): /home/u518942720/domains/deepskyblue-baboon-535842.hostingersite.com/public_html/wp-content/updraft/plugins-old
+0000.006 () Restore failed
